@@ -57,3 +57,22 @@ Evidence: Confidential training evidence
 NOTE:
 The Flask application on port 5000 is a separate
 supporting practice environment. It is not LAB-01.
+
+6. EVIDENCE STORAGE FLOW
+
+[Student / Tester]
+       |
+       | Capture screenshots and test results
+       v
+[Local Evidence Folder]
+       |
+       | Organized documentation
+       v
+[GitHub Repository]
+
+Evidence Classification:
+Confidential training evidence
+
+Publication:
+Public repository - sharing subject to
+authorization and academy approval.
