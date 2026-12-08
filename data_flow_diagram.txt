@@ -1,0 +1,59 @@
+
+CYBERSECURITY INTERNSHIP
+DATA-FLOW DIAGRAM
+Task: Legal Scope, Asset Inventory & Threat Model
+
+1. SYSTEM COMPONENTS
+
+[Student / Tester]
+       |
+       | HTTP Request
+       v
+[Local Flask Application]
+       |
+       | Input Processing
+       v
+[Application Response]
+       |
+       | HTTP Response
+       v
+[Student / Tester]
+
+
+2. RABTECH AUTHORIZED LAB BOUNDARIES
+
+[Authorized Tester]
+       |
+       +------> LAB-01
+       |        127.0.0.1:8080
+       |        Local Training Web App
+       |
+       +------> LAB-02
+                192.168.56.20
+                Vulnerable VM
+
+
+3. TRUST BOUNDARIES
+
+TB-01: Student browser to local Flask application.
+TB-02: Tester access to authorized LAB-01.
+TB-03: Tester access to authorized LAB-02.
+TB-04: Evidence stored locally in the Evidence folder.
+
+4. DATA CLASSIFICATION
+
+User Input: Test data
+Application Output: Test response
+Evidence: Confidential training evidence
+
+5. SECURITY RESTRICTIONS
+
+- No unauthorized external targets.
+- No denial-of-service testing.
+- No persistence.
+- No outbound traffic from LAB-02.
+- No third-party scanning.
+
+NOTE:
+The Flask application on port 5000 is a separate
+supporting practice environment. It is not LAB-01.

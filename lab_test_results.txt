@@ -1,0 +1,16 @@
+CYBERSECURITY PRACTICE LAB
+Task: Legal Scope, Asset Inventory & Threat Model
+
+Test 1: Local Application Availability
+Target: http://127.0.0.1:5000
+Status: PASS
+Result: Flask application loaded successfully.
+
+Test 2: Normal Form Submission
+Input: Hello Cybersecurity Lab
+Status: PASS
+Result: Application accepted the input and displayed the submitted message.
+
+Environment: Localhost
+Testing Type: Authorized local functional testing
+Date: 08-12-2026
